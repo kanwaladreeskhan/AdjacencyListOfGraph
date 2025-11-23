@@ -1,0 +1,7 @@
+C:\Users\FC Technologies\Documents\Visual Studio 2022\AdjacencyListOfGraph\AdjacencyListOfGraph\bin\Debug\AdjacencyListOfGraph.exe.config
+C:\Users\FC Technologies\Documents\Visual Studio 2022\AdjacencyListOfGraph\AdjacencyListOfGraph\bin\Debug\AdjacencyListOfGraph.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\AdjacencyListOfGraph\AdjacencyListOfGraph\bin\Debug\AdjacencyListOfGraph.pdb
+C:\Users\FC Technologies\Documents\Visual Studio 2022\AdjacencyListOfGraph\AdjacencyListOfGraph\obj\Debug\AdjacencyListOfGraph.csproj.AssemblyReference.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\AdjacencyListOfGraph\AdjacencyListOfGraph\obj\Debug\AdjacencyListOfGraph.csproj.CoreCompileInputs.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\AdjacencyListOfGraph\AdjacencyListOfGraph\obj\Debug\AdjacencyListOfGraph.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\AdjacencyListOfGraph\AdjacencyListOfGraph\obj\Debug\AdjacencyListOfGraph.pdb
